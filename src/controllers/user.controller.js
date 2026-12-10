@@ -15,7 +15,7 @@ const registerUser = asyncHandler(async (req, res) => {
 
   if (existedUser) {
     throw new ApiError(409, "User with this email is Already existed.");
-  };
+  }
 
-
+  const photoLocalPath = req.files?.photo[0]?.path;
 });
