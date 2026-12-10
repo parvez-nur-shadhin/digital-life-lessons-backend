@@ -30,6 +30,9 @@ const userSchema = new Schema(
     isPremium: {
       type: Boolean,
     },
+    refreshToken: {
+      type: String,
+    },
   },
   { timestamps: true },
 );
