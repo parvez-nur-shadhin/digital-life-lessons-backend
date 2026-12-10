@@ -19,7 +19,7 @@ const userSchema = new Schema(
       required: true,
       unique: true,
     },
-    photoUrl: {
+    photo: {
       type: String,
       required: true,
     },
